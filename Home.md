@@ -26,6 +26,10 @@ rename, and create commit such as: **Create [language] files - changelog [curren
 
 preferably by language and file name, such as: **[Language] - Translate about.md**, and assign to people
 
+![issue 1](images/issue_01.png)
+
+![issue 2](images/issue_02.png)
+
 # 2. Changes on the English source
 
 ## 2.1 A milestone can be created for all tasks regarding that version, 
