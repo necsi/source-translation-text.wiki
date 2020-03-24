@@ -2,7 +2,7 @@ Welcome to the source-translation-text wiki!
 
 This is the workflow to test/document
 
-# A. New language addition
+# A) New language addition
 
 When a new language is added:
 
@@ -14,7 +14,7 @@ When a new language is added:
 
 4. Language leader can create issues, preferably by language and file name, such as: ```[Language] - Translate about.md```, and assign to people
 
-# B Changes on the English source
+# B) Changes on the English source
 
 if English source has changed
 
@@ -35,11 +35,3 @@ if English source has changed
 8. Leader/Admin is to review and merge this PR
 
 9. Once the task is done, leader will need to check off their checkbox in the original issue
-
-
-## B 
-
-
-## 1.2  
-
-copy the source folder, rename, and create commit such as: Create [language] files - changelog [current version]
