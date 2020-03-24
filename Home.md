@@ -8,13 +8,19 @@ When a new language is added:
 
 ## 1.1 - Create a Project with its name
 
+![project add 1](images/new_project_01.png)
+
 ## 1.2 Add information 
 
 and  lead/contacts in the description. Use Automated Kanban/reviews template.
 
+![project add 2](images/new_project_02.png)
+
 ## 1.3 copy the source folder
 
 rename, and create commit such as: **Create [language] files - changelog [current version]**
+
+![language add 1](images/first_commit_language.png)
 
 ## 1.4 Language leader can create issues
 
