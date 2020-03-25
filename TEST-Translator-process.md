@@ -15,6 +15,10 @@
 
 2. Create initial issue
 
+| [[images/issue_01.png]] |
+| --- |
+| [[images/issue_02.png]] |
+
 3. Fork repo, push commit, request PR
 
 4. Close issue after PR is merged
