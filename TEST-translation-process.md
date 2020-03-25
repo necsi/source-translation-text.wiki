@@ -1,6 +1,6 @@
 Welcome to the source-translation-text wiki!
 
-This is the workflow to test/document. From [@minguyen1288](https://github.com/minguyen1288), [@futtetennista])(https://github.com/futtetennista)
+This is the workflow to test/document. From [@minguyen1288](https://github.com/minguyen1288), [@futtetennista](https://github.com/futtetennista)
 
 # 1 - For Admins and english editors
 
