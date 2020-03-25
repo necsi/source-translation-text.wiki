@@ -21,10 +21,29 @@
 
 3. Fork repo, push commit, request PR
 
+| [[images/fork.png]] |
+| --- |
+
+make the edits (e.g. editing About.md) and commit
+
+| [[images/commit.png]] |
+| --- |
+
+Request a pull request
+
+| [[images/pr_01.png]] |
+| --- |
+| [[images/pr_02.png]] |
+
+(the admin then perform a merge (see _WIKI ADMIN TBA LINK_)
+
+| [[images/merge.png]] |
+
 4. Close issue after PR is merged
 
-2. [Create issue templates](#create-issue-templates) (only need occasional update, such as adding new language)
+| [[images/close.png]] |
 
+2. [Create issue templates](#create-issue-templates) (only need occasional update, such as adding new language)
 
 # Tasks for existing languages
 
