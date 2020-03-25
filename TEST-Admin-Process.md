@@ -41,7 +41,8 @@
 
 3. If successful, you should see the update like below:
 
-[[images/settings_success.png]]
+| [[images/settings_success.png]] |
+| --- |
 
 ---
 
@@ -49,15 +50,18 @@
 
 1. Go to Labels via **Issues > Labels**
 
-[[images/labels.png]]
+| [[images/labels.png]] |
+| --- |
 
 2. You can edit or delete existing labels, or add a new label
 
-[[images/labels_add_edit_delete.png]]
+| [[images/labels_add_edit_delete.png]] |
+| --- |
 
 3. You can create a new label. For example, English, Source Change, etc.
 
-[[images/labels_create.png]]
+| [[images/labels_create.png]] |
+| --- |
 
 ---
 
@@ -65,44 +69,55 @@
 
 1. Click **Settings**
 
-[[images/settings_bar.png]]
+| [[images/settings_bar.png]] |
+| --- |
 
 2. Scroll down to **Features > Issues**, click **Set up templates**
 
-[[images/templates_setup.png]]
+| [[images/templates_setup.png]] |
+| --- |
 
 3. Add a custom template
 
-[[images/templates_select.png]]
+| [[images/templates_select.png]] |
+| --- |
 
 4. Click **Preview and edit** to see template preview
 
-[[images/templates_add.png]]
+| [[images/templates_add.png]] |
+| --- |
 
 5. Open template to edit
 
-[[images/templates_preview.png]]
+| [[images/templates_preview.png]] |
+| --- |
 
 6. Edit template to desired format. Click **Close preview** after done editing
 
-[[images/templates_edit.png]]
+| [[images/templates_edit.png]] |
+| --- |
 
 7. Template should look like this
 
-[[images/templates_success.png]]
+| [[images/templates_success.png]] |
+| --- |
 
 8. Commit template updates
 
-[[images/templates_commit.png]]
+| [[images/templates_commit.png]] |
+| --- |
 
 9. To verify that template is successfully added, go to create a new issue
 
-[[images/templates_new_issue.png]]
+| [[images/templates_new_issue.png]] |
+| --- |
 
 10. You should see your template available. Click **Get started** to create a new issue with template
 
-[[images/templates_new_issue_start.png]]
+| [[images/templates_new_issue_start.png]] |
+| --- |
 
 11. You should see something like this
 
-[[images/templates_success_issue.png]]
+| [[images/templates_success_issue.png]] |
+| --- |
