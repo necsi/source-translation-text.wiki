@@ -10,7 +10,7 @@
 
 1. Add [Settings for Branch Protection](#settings-for-branch-protection)
 
-2. [Create issue templates](#create-issue-templates) (only need occasional update, such as adding new language)\
+2. [Create issue templates](#create-issue-templates) (only need occasional update, such as adding new language)
 
 3. Review and merge PRs from forks
 
