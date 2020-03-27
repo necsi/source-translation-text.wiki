@@ -125,8 +125,8 @@ This step may be skipped if you use keyword in [#4](#4-make-the-edits-eg-editing
 
 2. If issue already exists and is not assigned to someone else in your team, you can assign to yourself if you want.
 
-3. [Push commit](#4-make-the-edits-eg-editing-aboutmd-and-commit), [request PR](#5-request-a-pull-request)
+3. [Add commit](#4-make-the-edits-eg-editing-aboutmd-and-commit), [Rebase to upstream](#5-keep-your-repo-up-to-date-with-upstreamoriginal), [request PR](#6-request-a-pull-request)
 
-4. [Close issue](#7-close-issue-after-pr-is-merged) after PR is merged (may not need if you use keyword).
+4. [Close issue](#8-close-issue-after-pr-is-merged) after PR is merged (may not need if you use keyword).
 
 5. For issue with checkboxes such as English source has change that needs all translations, make sure you check off your language after merged PR.
