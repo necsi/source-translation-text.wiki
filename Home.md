@@ -4,9 +4,9 @@
 
 Courtesy: [@minguyen1288](https://github.com/minguyen1288), [@acataleptico](https://github.com/acataleptico)
 
-* [TEST Admin Process and step-by-step guide ](TEST-Admin-Process)
-
 ## Administrator guide
+
+* [TEST Admin Process and step-by-step guide ](TEST-Admin-Process)
 
 ##  Translator (lead and translator team) guide
 
